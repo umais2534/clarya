@@ -32,10 +32,10 @@ export default function Header() {
             <Image src="/Header/headphones.svg" alt="Phone" width={20} height={20} className='mr-2'/>
             Talk to Sales
           </Link>
-          <Link href="/login" className="text-gray-600 hover:text-gray-900">
+          <Link href="/?auth=login" className="text-gray-600 hover:text-gray-900">
             Log In
           </Link>
-          <Link href="/signup" className="bg-teal-600 text-white px-4 py-2 rounded-md hover:bg-teal-700">
+          <Link href="/?auth=login" className="bg-teal-600 text-white px-4 py-2 rounded-md hover:bg-teal-700">
             Sign Up
           </Link>
           
